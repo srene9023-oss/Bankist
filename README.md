@@ -28,7 +28,7 @@ An interactive js bank application
   
 ## 🔴 Notes
 We used hardcoded bank accounts date (simulating data coming from real bank API).
-The userName is the first letter of each name in the user's full Name (Abdelrahman Adel===>AA).
+The userName is the first letter of each name in the user's full Name (Rene Sotelo===>RS).
 
 
 ![image (2)](https://github.com/user-attachments/assets/99453700-4265-482e-992f-0e10c1ff1a26)
